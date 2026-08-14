@@ -1,0 +1,32 @@
+# credentials — never commit
+.env
+.env.*
+wallet/
+Wallet_*/
+Wallet_*.zip
+*.pem
+*.p12
+*.sso
+tnsnames.ora
+sqlnet.ora
+
+# raw source data (public Seoul open data, distributed separately / oversized)
+data/raw/
+*.csv
+
+# pipeline intermediates (regenerated on each run)
+data/work/source_*.json
+data/work/checkpoint.json
+data/work/run.log
+data/work/enriched_in.json
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
