@@ -1,0 +1,25 @@
+{
+  "program_id": "P-0924",
+  "name": "1인가구의 일상 속 안전을 위한 셀프 디펜스 1차 참여자 모집",
+  "content": "서울 생활권 1인가구를 위한 안전 프로그램 '셀프 디펜스'. 호신술과 심폐소생술을 대면으로 배우고, 희망 시 경찰이 주거지를 방문해 방범 점검을 지원한다(마포 거주자). 안전·체력 교육이라 관계망이나 생활자립역량 형성으로는 보기 어렵다.",
+  "rationale": "호신술·응급대처 역량으로 1인가구의 안전을 높인다.",
+  "regions": [
+    "마포구"
+  ],
+  "target_age": [
+    "전연령"
+  ],
+  "access_mode": "보편",
+  "stimulates_stigma": [
+    "STG_FaceExposure"
+  ],
+  "deepens_dependency": [],
+  "fulfills_needs": [],
+  "status": "운영중",
+  "evidence_ids": [],
+  "_audit": {
+    "access_mode": "서울 생활권 1인가구 누구나, 등본은 1인가구 증빙 → 보편",
+    "STG_FaceExposure": "대면 호신술 교육(rule8)",
+    "fulfills_needs": "호신술·안전·체력은 rule2(b) 자립역량 아님 → 빈 값"
+  }
+}

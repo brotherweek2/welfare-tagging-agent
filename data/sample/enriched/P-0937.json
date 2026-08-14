@@ -1,0 +1,27 @@
+{
+  "program_id": "P-0937",
+  "name": "[사회적관계망 프로그램] 마포생활백서(동행편)-끼리끼리",
+  "content": "서울(마포) 생활권 1인가구의 사회적 관계망 확장을 위한 '마포생활백서(동행편)-끼리끼리'. 개인 또는 그룹이 월 1회 이상 정기 모임을 꾸리도록 6개월간 그룹 활동비를 지원한다. 자율 모임을 통한 관계망 형성을 돕되, 타기관 동일사업 참여자와 3년 이상 연속 참여자는 지원에서 제외된다.",
+  "rationale": "정기 모임 활동비를 지원해 1인가구의 관계망을 형성·유지한다.",
+  "regions": [
+    "마포구"
+  ],
+  "target_age": [
+    "전연령"
+  ],
+  "access_mode": "중복배제",
+  "stimulates_stigma": [
+    "STG_FaceExposure"
+  ],
+  "deepens_dependency": [],
+  "fulfills_needs": [
+    "NEED_RelationRestore"
+  ],
+  "status": "운영중",
+  "evidence_ids": [],
+  "_audit": {
+    "access_mode": "타기관 동일사업 참여자 제외 명시 → 중복배제(rule4)",
+    "STG_FaceExposure": "대면 정기 모임(rule8)",
+    "NEED_RelationRestore": "사회적 관계망 확장 위한 모임 지원(rule2 a)"
+  }
+}

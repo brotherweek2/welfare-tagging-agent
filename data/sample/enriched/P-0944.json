@@ -1,0 +1,26 @@
+{
+  "program_id": "P-0944",
+  "name": "마포구 거주하는 50~60대를 위한 웰다잉 특강 - 잘 사(死)는 법",
+  "content": "마포구 거주 50~60대를 위한 웰다잉 특강 '잘 사(死)는 법'. 3회기 동안 죽음과 삶을 돌아보는 강의를 대면으로 진행한다. 교양 강의 중심이라 관계망이나 생활자립역량 형성으로는 보기 어렵다.",
+  "rationale": "웰다잉 강의로 삶과 죽음을 성찰하도록 돕는다.",
+  "regions": [
+    "마포구"
+  ],
+  "target_age": [
+    "중장년",
+    "노인"
+  ],
+  "access_mode": "보편",
+  "stimulates_stigma": [
+    "STG_FaceExposure"
+  ],
+  "deepens_dependency": [],
+  "fulfills_needs": [],
+  "status": "운영중",
+  "evidence_ids": [],
+  "_audit": {
+    "access_mode": "마포 거주 50~60대 누구나 → 보편",
+    "STG_FaceExposure": "대면 특강(rule8)",
+    "fulfills_needs": "웰다잉 교양 강의 → 관계망·자립역량 아님 → 빈 값(rule2)"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "program_id": "P-0926",
+  "name": "40-50대 1인가구를 위한 집단상담_마포생활백서(마음편) '이달의 심리 3차' 참여자 모집",
+  "content": "마포구 40~50대 1인가구를 위한 집단상담 '마포생활백서(마음편) 이달의 심리'. 5회기 동안 감정과 관계 속 자신을 들여다보며 외로움·결핍을 돌아본다. 대면 집단 정서 프로그램으로, 정서 회복은 처방 needs(관계망·자립) 정의에 포함되지 않는다.",
+  "rationale": "집단상담으로 자기이해와 정서 회복을 돕는다.",
+  "regions": [
+    "마포구"
+  ],
+  "target_age": [
+    "중장년"
+  ],
+  "access_mode": "보편",
+  "stimulates_stigma": [
+    "STG_FaceExposure"
+  ],
+  "deepens_dependency": [],
+  "fulfills_needs": [],
+  "status": "운영중",
+  "evidence_ids": [],
+  "_audit": {
+    "access_mode": "우선선발(외로움 수준)은 우선순위지 자격심사 아님 → 보편",
+    "STG_FaceExposure": "대면 집단상담(rule8)",
+    "fulfills_needs": "정서·자기이해 → 관계망·자립역량 아님 → 빈 값(rule2, P-0585와 동일)",
+    "target_age": "골격 [청년,중장년]이나 골격명·본문 모두 40~50대 → 중장년으로 정정(rule7)",
+    "MERGE_SUSPECT": "norm_title 병합으로 20~30대 회차 일부 섞임 — 골격명 40~50대 기준 작성"
+  }
+}

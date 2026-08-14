@@ -1,0 +1,29 @@
+{
+  "program_id": "P-0935",
+  "name": "[마포구1인가구지원공모사업]'셀프 디펜스' (심화) 무기대처편 1차",
+  "content": "마포구 생활권 1인가구의 자기방어·응급대처 역량을 위한 호신술 심화 '셀프 디펜스(무기대처편)'. 크라브마가 기술로 흉기 공격 방어·대응을 대면으로 익힌다. 마포 거주·중위소득 150% 이하를 우선 선정해 소득 증빙을 메일로 제출하며, 안전·체력 교육이다.",
+  "rationale": "심화 호신술로 위협 상황 대처 역량을 높인다.",
+  "regions": [
+    "마포구"
+  ],
+  "target_age": [
+    "전연령"
+  ],
+  "access_mode": "보편",
+  "stimulates_stigma": [
+    "STG_FaceExposure",
+    "STG_WelfareLabel",
+    "STG_SelfAction"
+  ],
+  "deepens_dependency": [],
+  "fulfills_needs": [],
+  "status": "종료",
+  "evidence_ids": [],
+  "_audit": {
+    "access_mode": "1인가구면 신청 가능, 중위소득은 우선선정 → 보편",
+    "STG_FaceExposure": "대면 호신술 교육(rule8)",
+    "STG_WelfareLabel": "중위소득 150% 우선선정=소득기준 노출",
+    "STG_SelfAction": "소득 증빙서류 메일 제출",
+    "fulfills_needs": "안전·체력 → 자립역량 아님 → 빈 값(rule2 b)"
+  }
+}

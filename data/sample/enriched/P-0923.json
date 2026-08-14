@@ -1,0 +1,28 @@
+{
+  "program_id": "P-0923",
+  "name": "1인가구 야외 및 문화과학 체험 프로그램 '마포1家 방방곡곡' 참여자 추가 모집",
+  "content": "서울 생활권 30~50대 1인가구를 위한 야외·문화·과학 체험 '마포1家 방방곡곡'. 문화비축기지·박물관·서울둘레길 등을 8회기에 걸쳐 함께 다니며 회기마다 교류한다. 대면 집단 체험으로 관계망 형성을 돕는다(우선선정 중장년).",
+  "rationale": "함께하는 문화·야외 체험으로 1인가구의 관계망을 형성한다.",
+  "regions": [
+    "마포구"
+  ],
+  "target_age": [
+    "청년",
+    "중장년"
+  ],
+  "access_mode": "보편",
+  "stimulates_stigma": [
+    "STG_FaceExposure"
+  ],
+  "deepens_dependency": [],
+  "fulfills_needs": [
+    "NEED_RelationRestore"
+  ],
+  "status": "운영중",
+  "evidence_ids": [],
+  "_audit": {
+    "access_mode": "우선선정·서울시 추가 스크리닝은 자격심사 아님, 타센터 동일프로그램 중복참여 제한은 행정적 중복방지 → 보편",
+    "STG_FaceExposure": "대면 집단 체험(rule8)",
+    "NEED_RelationRestore": "방방곡곡 시리즈=집단 동행·교류, 사회적 관계망 형성(rule2 a)"
+  }
+}

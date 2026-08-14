@@ -1,0 +1,28 @@
+{
+  "program_id": "P-0920",
+  "name": "중장년 1인가구 '따로 또 같이, 행복한 동행'을 모집합니다.",
+  "content": "동작구 중장년(만 40~64세) 1인가구를 위한 '따로 또 같이, 행복한 동행'. 새 친구를 사귀고 이웃과 온기를 나누는 추억 만들기 공동활동을 제공한다. 대면 집단활동으로 이웃 관계망 형성에 초점이 있다.",
+  "rationale": "공동활동으로 이웃 관계망을 형성한다.",
+  "regions": [
+    "동작구"
+  ],
+  "target_age": [
+    "중장년",
+    "노인"
+  ],
+  "access_mode": "보편",
+  "stimulates_stigma": [
+    "STG_FaceExposure"
+  ],
+  "deepens_dependency": [],
+  "fulfills_needs": [
+    "NEED_RelationRestore"
+  ],
+  "status": "운영중",
+  "evidence_ids": [],
+  "_audit": {
+    "access_mode": "중장년 1인가구 누구나 → 보편",
+    "STG_FaceExposure": "대면 집단활동(rule8)",
+    "NEED_RelationRestore": "새 친구 사귀고 나눔=관계망(rule2 a)"
+  }
+}

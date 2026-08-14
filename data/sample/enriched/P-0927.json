@@ -1,0 +1,23 @@
+{
+  "program_id": "P-0927",
+  "name": "[1인가구] 걸어서 마포속으로(문학의 도시 마포편) 참여자 모집",
+  "content": "서울 생활권 1인가구를 위한 마포 독립서점 탐방 '걸어서 마포속으로(문학의 도시)'. 안내에 따라 마포구 내 독립서점을 자율적으로 둘러보고 인증사진을 제출한다. 개인 단위 자율 탐방이라 외출 계기는 되지만 참가자 간 관계 형성으로 이어지지는 않는다.",
+  "rationale": "",
+  "regions": [
+    "마포구"
+  ],
+  "target_age": [
+    "전연령"
+  ],
+  "access_mode": "보편",
+  "stimulates_stigma": [],
+  "deepens_dependency": [],
+  "fulfills_needs": [],
+  "status": "종료",
+  "evidence_ids": [],
+  "_audit": {
+    "access_mode": "서울 생활권 1인가구 누구나 → 보편",
+    "STG_FaceExposure_미부여": "개별 자율 탐방, 대면 집합 아님 → 신상 식별 없음",
+    "fulfills_needs": "개인 자율 활동 → 관계망·자립역량 아님 → 빈 값(rule2)"
+  }
+}

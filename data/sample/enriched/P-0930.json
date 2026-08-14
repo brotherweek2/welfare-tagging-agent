@@ -1,0 +1,25 @@
+{
+  "program_id": "P-0930",
+  "name": "[1인가구] 이달의 心리(3차) 참여자 모집",
+  "content": "서울 생활권 1인가구를 위한 집단상담 '이달의 心리'. 자기이해와 스트레스 완화를 위해 미술치료·아로마테라피·대화기술 등으로 진행하는 대면 집단 정서 프로그램이다. 정서 회복은 처방 needs(관계망·자립) 정의에 포함되지 않는다.",
+  "rationale": "집단상담으로 자기이해와 스트레스 완화를 돕는다.",
+  "regions": [
+    "마포구"
+  ],
+  "target_age": [
+    "전연령"
+  ],
+  "access_mode": "보편",
+  "stimulates_stigma": [
+    "STG_FaceExposure"
+  ],
+  "deepens_dependency": [],
+  "fulfills_needs": [],
+  "status": "종료",
+  "evidence_ids": [],
+  "_audit": {
+    "access_mode": "서울 생활권 1인가구 누구나(우선선정뿐) → 보편",
+    "STG_FaceExposure": "대면 집단상담(rule8)",
+    "fulfills_needs": "정서·스트레스 완화 → needs 아님(rule2, P-0585와 동일)"
+  }
+}

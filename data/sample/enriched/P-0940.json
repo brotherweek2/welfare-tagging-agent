@@ -1,0 +1,28 @@
+{
+  "program_id": "P-0940",
+  "name": "'마포1家 방방곡곡'(하반기) 참여자 모집",
+  "content": "서울 생활권 중장년(40~67세) 1인가구의 사회적 관계망 형성을 위한 '마포1家 방방곡곡'(하반기). 망원한강공원·하늘공원·성미산·청계천을 함께 산책하고 회기마다 참여자 간 교류 식사를 한다. 대면 집단 산책으로 관계망 형성을 돕는다.",
+  "rationale": "함께하는 산책과 교류 식사로 중장년 1인가구의 관계망을 형성한다.",
+  "regions": [
+    "마포구"
+  ],
+  "target_age": [
+    "중장년",
+    "노인"
+  ],
+  "access_mode": "보편",
+  "stimulates_stigma": [
+    "STG_FaceExposure"
+  ],
+  "deepens_dependency": [],
+  "fulfills_needs": [
+    "NEED_RelationRestore"
+  ],
+  "status": "종료",
+  "evidence_ids": [],
+  "_audit": {
+    "access_mode": "중장년 1인가구 누구나(가산점뿐) → 보편",
+    "STG_FaceExposure": "대면 집단 산책(rule8)",
+    "NEED_RelationRestore": "사회적 관계망 형성 명시+교류 식사(rule2 a)"
+  }
+}

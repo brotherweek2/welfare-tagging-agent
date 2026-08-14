@@ -1,0 +1,25 @@
+{
+  "program_id": "P-0925",
+  "name": "1인가구지원사업 공유회 참여자 모집",
+  "content": "마포구 1인가구지원사업 참여자들이 한 해 성과를 공유하는 공유회. 사업 성과 발표와 원예·가죽공예·아크릴화 등 소그룹 네트워킹 활동을 1회 진행한다. 일회성 행사라 지속적 관계망 형성으로 이어지기는 어렵다.",
+  "rationale": "",
+  "regions": [
+    "마포구"
+  ],
+  "target_age": [
+    "전연령"
+  ],
+  "access_mode": "보편",
+  "stimulates_stigma": [
+    "STG_FaceExposure"
+  ],
+  "deepens_dependency": [],
+  "fulfills_needs": [],
+  "status": "종료",
+  "evidence_ids": [],
+  "_audit": {
+    "access_mode": "지원사업 이용자 누구나 → 보편",
+    "STG_FaceExposure": "대면 공유회 행사(rule8)",
+    "fulfills_needs": "일회성 공유회 → 지속 관계망 형성 보기 어려움 → 빈 값"
+  }
+}

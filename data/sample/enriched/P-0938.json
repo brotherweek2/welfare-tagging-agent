@@ -1,0 +1,28 @@
+{
+  "program_id": "P-0938",
+  "name": "[적응지원 프로그램] '홀로, 또 같이'",
+  "content": "마포 청년(20~30대) 1인가구 적응지원 '홀로, 또 같이'. 영화 감상·무드등 만들기와 그림검사로 1인가구로 살아가는 자신과 다양한 삶의 방식을 나누고 공감한다. 비슷한 처지의 1인가구와 경험을 나누는 대면 집단활동이라 또래 소통의 계기가 된다.",
+  "rationale": "비슷한 1인가구와 경험을 나누며 소통의 계기를 만든다.",
+  "regions": [
+    "마포구"
+  ],
+  "target_age": [
+    "청년"
+  ],
+  "access_mode": "보편",
+  "stimulates_stigma": [
+    "STG_FaceExposure"
+  ],
+  "deepens_dependency": [],
+  "fulfills_needs": [
+    "NEED_RelationRestore"
+  ],
+  "status": "종료",
+  "evidence_ids": [],
+  "_audit": {
+    "access_mode": "청년 1인가구 신청 → 보편",
+    "STG_FaceExposure": "대면 집단활동(rule8)",
+    "NEED_RelationRestore": "비슷한 1인가구와 경험·이야기 나눔=또래 소통(rule2 a)",
+    "현행판정": "청년 전용 → 빈틈"
+  }
+}

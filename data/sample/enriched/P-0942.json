@@ -1,0 +1,28 @@
+{
+  "program_id": "P-0942",
+  "name": "마포1家 혼밥탈출 (4기) 참여자 모집",
+  "content": "서울 생활권 중장년(40~67세) 1인가구를 위한 소셜다이닝 '마포1家 혼밥탈출'. 평일 점심에 다른 1인가구와 합정역 인근 식당에서 4회기 함께 식사하며 대화를 나눈다. 함께 먹고 교류하는 대면 활동으로 관계망 형성을 돕는다.",
+  "rationale": "공동 식사를 매개로 1인가구의 관계망을 형성한다.",
+  "regions": [
+    "마포구"
+  ],
+  "target_age": [
+    "중장년",
+    "노인"
+  ],
+  "access_mode": "보편",
+  "stimulates_stigma": [
+    "STG_FaceExposure"
+  ],
+  "deepens_dependency": [],
+  "fulfills_needs": [
+    "NEED_RelationRestore"
+  ],
+  "status": "종료",
+  "evidence_ids": [],
+  "_audit": {
+    "access_mode": "중장년 1인가구 누구나, 등본은 1인가구 증빙 → 보편",
+    "STG_FaceExposure": "식당 대면 공동식사(rule8)",
+    "NEED_RelationRestore": "함께 식사·대화=소셜다이닝(rule2 a)"
+  }
+}

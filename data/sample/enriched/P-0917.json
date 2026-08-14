@@ -1,0 +1,28 @@
+{
+  "program_id": "P-0917",
+  "name": "*중장년* 1인 가구! 일랑일랑 참여자 모집",
+  "content": "동작구 중장년(40~64세) 1인가구를 위한 손뜨개 모임 '일랑일랑'. 동작복지관에 모여 손뜨개를 배우고 만든 것을 이웃과 나누며 새 친구를 사귄다. 대면 집단활동으로 이웃 관계망을 형성하는 데 초점이 있다.",
+  "rationale": "함께 만들고 나누는 활동으로 이웃 관계망을 형성한다.",
+  "regions": [
+    "동작구"
+  ],
+  "target_age": [
+    "중장년",
+    "노인"
+  ],
+  "access_mode": "보편",
+  "stimulates_stigma": [
+    "STG_FaceExposure"
+  ],
+  "deepens_dependency": [],
+  "fulfills_needs": [
+    "NEED_RelationRestore"
+  ],
+  "status": "종료",
+  "evidence_ids": [],
+  "_audit": {
+    "access_mode": "동작구 거주 중장년 누구나 → 보편",
+    "STG_FaceExposure": "동작복지관 대면 모임(rule8)",
+    "NEED_RelationRestore": "친구 사귀고 나눔=관계망(rule2 a)"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "program_id": "P-0941",
+  "name": "걸어서 마포속으로-자연의 도시, 마포편",
+  "content": "마포구가족센터의 '걸어서 마포속으로(자연의 도시)'. 안내자료(PPT)를 받아 망원한강공원 등 코스를 개별적으로 다녀와 인증사진과 만족도조사를 제출한다. 개인 단위 자율 탐방이라 외출 계기는 되지만 참가자 간 관계 형성으로 이어지지는 않는다.",
+  "rationale": "",
+  "regions": [
+    "마포구"
+  ],
+  "target_age": [
+    "전연령"
+  ],
+  "access_mode": "보편",
+  "stimulates_stigma": [],
+  "deepens_dependency": [],
+  "fulfills_needs": [],
+  "status": "종료",
+  "evidence_ids": [],
+  "_audit": {
+    "access_mode": "서울 생활권 1인가구 누구나 → 보편",
+    "STG_FaceExposure_미부여": "개별 자율 탐방, 대면 집합 아님",
+    "fulfills_needs": "개인 자율 활동 → 관계망·자립역량 아님 → 빈 값(rule2)"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "program_id": "P-0931",
+  "name": "[1인가구] 일상루틴- 身편",
+  "content": "서울 생활권 20~30대 1인가구를 위한 건강 생활습관 교육 '일상루틴-身편'. 식습관을 점검하고 나만의 체력 관리 운동 루틴을 만드는 실습을 진행한다. 건강·체력 증진이 목적이라 관계망이나 자립역량 형성으로는 보기 어렵고, 청년 전용이라 중장년은 제외된다.",
+  "rationale": "건강한 생활습관과 체력 관리 루틴을 갖추도록 돕는다.",
+  "regions": [
+    "마포구"
+  ],
+  "target_age": [
+    "청년"
+  ],
+  "access_mode": "보편",
+  "stimulates_stigma": [
+    "STG_FaceExposure"
+  ],
+  "deepens_dependency": [],
+  "fulfills_needs": [],
+  "status": "종료",
+  "evidence_ids": [],
+  "_audit": {
+    "access_mode": "20~30대 1인가구 신청(우선선정뿐) → 보편",
+    "STG_FaceExposure": "대면 실습 교육(rule8)",
+    "fulfills_needs": "식습관·체력관리=건강증진 → needs 아님(rule2, P-0137과 동일)",
+    "현행판정": "청년 전용 → 빈틈"
+  }
+}

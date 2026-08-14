@@ -1,0 +1,28 @@
+{
+  "program_id": "P-0919",
+  "name": "2026년 따뜻한 한끼나눔 참여자를 모집합니다.(동작신대방사회복지관)",
+  "content": "동작신대방사회복지관이 동작구 중장년(50~70세) 1인가구를 대상으로 운영하는 '따뜻한 한끼나눔'. 월 2회 이상 공동식사와 함께 반려식물 만들기·스마트폰 특강·영화 공동관람·안부확인을 제공한다. 함께 먹고 어울리는 대면 활동으로 고립을 완화하고 이웃 관계망을 형성한다.",
+  "rationale": "공동식사와 집단활동으로 중장년 1인가구의 관계망을 형성한다.",
+  "regions": [
+    "동작구"
+  ],
+  "target_age": [
+    "중장년",
+    "노인"
+  ],
+  "access_mode": "보편",
+  "stimulates_stigma": [
+    "STG_FaceExposure"
+  ],
+  "deepens_dependency": [],
+  "fulfills_needs": [
+    "NEED_RelationRestore"
+  ],
+  "status": "운영중",
+  "evidence_ids": [],
+  "_audit": {
+    "access_mode": "중장년 1인가구 누구나 → 보편",
+    "STG_FaceExposure": "대면 공동식사·집단활동(rule8)",
+    "NEED_RelationRestore": "공동식사·교류=관계망(rule2 a)"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "program_id": "P-0921",
+  "name": "중장년 힐링프로그램 '중장년 누림학교'로 초대합니다.",
+  "content": "동작종합사회복지관이 동작구 중장년(40~64세)을 위해 운영하는 힐링 프로그램 '누림학교'. 음악과 함께하는 요가, 나들이 등으로 지친 마음을 살피고 외로움을 달랜다. 정서적 힐링·여가 위주라 관계망이나 생활자립역량 형성으로는 이어지지 않는다.",
+  "rationale": "요가·나들이로 중장년의 정서적 피로와 외로움을 완화한다.",
+  "regions": [
+    "동작구"
+  ],
+  "target_age": [
+    "중장년",
+    "노인"
+  ],
+  "access_mode": "보편",
+  "stimulates_stigma": [
+    "STG_FaceExposure"
+  ],
+  "deepens_dependency": [],
+  "fulfills_needs": [],
+  "status": "종료",
+  "evidence_ids": [],
+  "_audit": {
+    "access_mode": "중장년 누구나 → 보편",
+    "STG_FaceExposure": "대면 요가·나들이(rule8)",
+    "fulfills_needs": "힐링·요가·여가는 정서회복 → needs 아님(rule2, P-0585와 동일 기준)"
+  }
+}

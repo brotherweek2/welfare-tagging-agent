@@ -1,0 +1,26 @@
+{
+  "program_id": "P-0929",
+  "name": "[1인가구] 슬기로운 1인생활 참여자 모집",
+  "content": "서울(마포) 생활권 20~30대 1인가구를 위한 '슬기로운 1인생활' 교육. 혼자 사는 삶의 의미와 방향을 찾고 생애 설계 등 미래 계획을 함께 다룬다. 청년 전용 대면 교육으로, 자기성찰·삶의 방향 모색 위주라 구체적 생활자립역량으로 보기는 어렵다.",
+  "rationale": "혼자 사는 삶의 방향을 점검하도록 돕는다.",
+  "regions": [
+    "마포구"
+  ],
+  "target_age": [
+    "청년"
+  ],
+  "access_mode": "보편",
+  "stimulates_stigma": [
+    "STG_FaceExposure"
+  ],
+  "deepens_dependency": [],
+  "fulfills_needs": [],
+  "status": "종료",
+  "evidence_ids": [],
+  "_audit": {
+    "access_mode": "20~30대 1인가구 신청, 우선선정뿐 → 보편",
+    "STG_FaceExposure": "대면 교육(rule8)",
+    "fulfills_needs": "삶의 의미·생애설계는 자기성찰 → 디지털·재무·주거 등 구체 자립역량 아님 → 빈 값(rule2)",
+    "현행판정": "청년 전용 → 빈틈"
+  }
+}

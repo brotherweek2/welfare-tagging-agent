@@ -1,0 +1,25 @@
+{
+  "program_id": "P-0932",
+  "name": "[1인가구] 홈인테리어편 참여자 모집",
+  "content": "서울 생활권 1인가구를 위한 '홈인테리어편' 교육. 자신의 생활패턴·취향에 맞는 홈 인테리어를 배우고 방을 직접 꾸미는 실습을 매 회기 진행한다. 개인 취향의 공간 꾸미기 취미 강습에 가까워 관계망이나 자립역량 형성으로는 보기 어렵다.",
+  "rationale": "취향에 맞는 공간 꾸미기를 배우도록 돕는다.",
+  "regions": [
+    "마포구"
+  ],
+  "target_age": [
+    "전연령"
+  ],
+  "access_mode": "보편",
+  "stimulates_stigma": [
+    "STG_FaceExposure"
+  ],
+  "deepens_dependency": [],
+  "fulfills_needs": [],
+  "status": "종료",
+  "evidence_ids": [],
+  "_audit": {
+    "access_mode": "서울 생활권 1인가구 신청(우선선정뿐) → 보편",
+    "STG_FaceExposure": "대면 실습 교육(rule8)",
+    "fulfills_needs": "홈인테리어 '꾸미기'는 취미·장식 → 주거 실무(P-0648)와 구분, 빈 값(rule2)"
+  }
+}

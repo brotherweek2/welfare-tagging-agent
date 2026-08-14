@@ -1,0 +1,28 @@
+{
+  "program_id": "P-0922",
+  "name": "청년 1인가구 모임 '청춘온(ON) 동작'에 초대합니다.",
+  "content": "동작구 청년(20~39세) 1인가구 모임 '청춘온(ON) 동작'. 새로운 동네 친구를 만나 온기를 나누고 다양한 프로그램에 함께 참여한다. 청년 전용 대면 모임이라 중장년 이상은 제외된다.",
+  "rationale": "공동 모임으로 청년 1인가구의 관계망을 형성한다.",
+  "regions": [
+    "동작구"
+  ],
+  "target_age": [
+    "청년"
+  ],
+  "access_mode": "보편",
+  "stimulates_stigma": [
+    "STG_FaceExposure"
+  ],
+  "deepens_dependency": [],
+  "fulfills_needs": [
+    "NEED_RelationRestore"
+  ],
+  "status": "운영중",
+  "evidence_ids": [],
+  "_audit": {
+    "access_mode": "동작구 청년 1인가구 누구나 → 보편",
+    "STG_FaceExposure": "대면 모임(rule8)",
+    "NEED_RelationRestore": "동네 친구 만남=관계망(rule2 a)",
+    "현행판정": "청년 전용 → 빈틈"
+  }
+}
