@@ -40,7 +40,7 @@ cp_path = os.path.join(WORK, "checkpoint.json")
 if os.path.exists(cp_path):
     cp = json.load(open(cp_path, encoding="utf-8"))
 else:
-    cp = {"total": 1833, "done": [], "failed": [], "updated_at": None}
+    cp = {"total": len(sk), "done": [], "failed": [], "updated_at": None}
 done = set(cp["done"])
 log = []
 errs = []
