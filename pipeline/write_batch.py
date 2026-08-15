@@ -13,7 +13,12 @@ ENR = os.path.join(WORK, "enriched")
 os.makedirs(ENR, exist_ok=True)
 
 # 잠긴 필드 대조용: 골격 로드
-sk = json.load(open(os.path.join(ROOT, "programs.json"), encoding="utf-8"))
+prog_path = os.path.join(ROOT, "programs.json")
+if not os.path.exists(prog_path):
+    print("programs.json이 필요합니다. 팀 공유 골격 파일이며 저장소에 포함되지 않습니다.")
+    print("data/sample/ 의 샘플 출력으로 결과 형식을 확인할 수 있습니다.")
+    sys.exit(1)
+sk = json.load(open(prog_path, encoding="utf-8"))
 skmap = {p["program_id"]: p for p in sk}
 onto = json.load(open(os.path.join(ROOT, "ontology.json"), encoding="utf-8"))
 STG = {e["id"] for e in onto["stigma_elements"]}
