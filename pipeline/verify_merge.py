@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""work/enriched/*.json(문형주 담당 457건)을 병합·검증하고 최종 산출:
+"""data/work/enriched/*.json(문형주 담당 457건)을 병합·검증하고 최종 산출:
  - programs_enriched_문형주.json (스키마 일치, _audit 제거)
  - programs_audit_문형주.json (program_id -> _audit)
  - verification_report_문형주.{md,json}
@@ -9,7 +9,8 @@ from collections import Counter
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(BASE)
-ENR = os.path.join(BASE, "enriched")
+WORK = os.path.join(ROOT, "data", "work")
+ENR = os.path.join(WORK, "enriched")
 
 onto = json.load(open(os.path.join(ROOT, "ontology.json"), encoding="utf-8"))
 STG = {e["id"] for e in onto["stigma_elements"]}
@@ -124,8 +125,8 @@ for pid in expected:
 def atomic(path, obj):
     tmp = path+".tmp"; json.dump(obj, open(tmp,"w",encoding="utf-8"), ensure_ascii=False, indent=2); os.replace(tmp, path)
 
-atomic(os.path.join(ROOT, "programs_enriched_문형주.json"), final)
-atomic(os.path.join(ROOT, "programs_audit_문형주.json"), audit)
+atomic(os.path.join(WORK, "programs_enriched_문형주.json"), final)
+atomic(os.path.join(WORK, "programs_audit_문형주.json"), audit)
 
 status = "❌ 검증 실패" if errors else f"✅ 검증 통과(경고 {len(warnings)}건)"
 report = {
@@ -137,7 +138,7 @@ report = {
     "no_limit_count": len(nolimit), "no_limit_ids": nolimit,
     "age_gap_count(청년/노인전용)": gap, "faceexposure_count": hyangotge_face,
 }
-atomic(os.path.join(ROOT, "verification_report_문형주.json"), report)
+atomic(os.path.join(WORK, "verification_report_문형주.json"), report)
 
 md = []
 md.append(f"# 검증 리포트 — 문형주 (programs_enriched)\n")
@@ -160,7 +161,7 @@ if errors:
     md.append("## ❌ 오류 목록"); md += [f"- {e}" for e in errors]
 md.append("\n## 경고 표본(최대 40)")
 md += [f"- {w}" for w in warnings[:40]]
-atomic(os.path.join(ROOT, "verification_report_문형주.md"), "\n".join(md))
+atomic(os.path.join(WORK, "verification_report_문형주.md"), "\n".join(md))
 
 print(status)
 print(f"output {len(final)} programs / expected {len(expected)}")

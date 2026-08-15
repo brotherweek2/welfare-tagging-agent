@@ -2,15 +2,15 @@
 """골격 programs.json의 각 제도에 대해 CSV 원문(내용+구조필드)을 재결합해 뽑는다.
 분류는 사람(에이전트)이 직접 한다. 이 스크립트는 '원문 확보'만 담당.
 사용: python extract_source.py START COUNT  (예: 0 20  → program_id 정렬 0..19)
-출력: work/source_<START>_<END>.json
+출력: data/work/source_<START>_<END>.json
 """
 import csv, sys, json, re, os
 
 csv.field_size_limit(2147483647)
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CSV_FILES = [
-    os.path.join(BASE, "서울시 1인가구 참여프로그램 현황 2025.csv"),
-    os.path.join(BASE, "서울시 1인가구 참여프로그램 현황 2026.csv"),
+    os.path.join(BASE, "data", "raw", "서울시 1인가구 참여프로그램 현황 2025.csv"),
+    os.path.join(BASE, "data", "raw", "서울시 1인가구 참여프로그램 현황 2026.csv"),
 ]
 
 # 컬럼 인덱스(헤더 위치 기준; 표시는 깨져도 순서는 고정)
@@ -111,7 +111,7 @@ for p in sub:
         "csv_body": merged_body,
     })
 
-os.makedirs(os.path.join(BASE, "work"), exist_ok=True)
-outfn = os.path.join(BASE, "work", f"source_{start}_{start+count}.json")
+os.makedirs(os.path.join(BASE, "data", "work"), exist_ok=True)
+outfn = os.path.join(BASE, "data", "work", f"source_{start}_{start+count}.json")
 json.dump(out, open(outfn, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 print(f"wrote {outfn}  ({len(out)} programs, {miss} unmatched)")

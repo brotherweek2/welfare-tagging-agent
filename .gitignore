@@ -15,10 +15,7 @@ data/raw/
 *.csv
 
 # pipeline intermediates (regenerated on each run)
-data/work/source_*.json
-data/work/checkpoint.json
-data/work/run.log
-data/work/enriched_in.json
+data/work/
 
 # python
 __pycache__/

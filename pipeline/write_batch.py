@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""work/enriched_in.json (enrich된 제도 객체 배열)을 받아
- 각 제도를 work/enriched/<program_id>.json 으로 원자적 기록 + checkpoint.json 갱신 + run.log append.
+"""data/work/enriched_in.json (enrich된 제도 객체 배열)을 받아
+ 각 제도를 data/work/enriched/<program_id>.json 으로 원자적 기록 + checkpoint.json 갱신 + run.log append.
  잠긴 필드(program_id, regions)는 골격값과 대조해 검증. enum 유효성 즉시 검사.
  사용: python write_batch.py"""
 import json, os, sys
@@ -8,7 +8,8 @@ from datetime import datetime, timezone
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(BASE)
-ENR = os.path.join(BASE, "enriched")
+WORK = os.path.join(ROOT, "data", "work")
+ENR = os.path.join(WORK, "enriched")
 os.makedirs(ENR, exist_ok=True)
 
 # 잠긴 필드 대조용: 골격 로드
@@ -28,9 +29,9 @@ def atomic_write(path, obj):
         json.dump(obj, f, ensure_ascii=False, indent=2)
     os.replace(tmp, path)
 
-batch = json.load(open(os.path.join(BASE, "enriched_in.json"), encoding="utf-8"))
+batch = json.load(open(os.path.join(WORK, "enriched_in.json"), encoding="utf-8"))
 
-cp_path = os.path.join(BASE, "checkpoint.json")
+cp_path = os.path.join(WORK, "checkpoint.json")
 if os.path.exists(cp_path):
     cp = json.load(open(cp_path, encoding="utf-8"))
 else:
@@ -73,7 +74,7 @@ cp["done"] = sorted(done)
 cp["updated_at"] = datetime.now(timezone.utc).isoformat()
 atomic_write(cp_path, cp)
 
-with open(os.path.join(BASE, "run.log"), "a", encoding="utf-8") as f:
+with open(os.path.join(WORK, "run.log"), "a", encoding="utf-8") as f:
     for l in log:
         f.write(l + "\n")
 

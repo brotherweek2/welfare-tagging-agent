@@ -70,14 +70,17 @@ python pipeline/write_batch.py
 python pipeline/verify_merge.py
 ```
 
-원자료 CSV(서울 1인가구 포털 공개 데이터)와 팀 공유 골격(programs.json)은
-용량·공유 범위 때문에 이 저장소에 포함하지 않는다. `data/sample/`에 태깅
-결과 30건을 대표 샘플로 넣어 출력 형식을 확인할 수 있게 했다.
+원자료 CSV(서울 1인가구 포털 공개 데이터)는 `data/raw/`에, 팀 공유 골격
+(`programs.json`)은 저장소 루트에 둔다. 둘 다 용량·공유 범위 때문에 이
+저장소에는 포함하지 않는다. 파이프라인 생성물은 `data/work/`에 떨어지며
+커밋 대상에서 제외된다. `data/sample/`에 태깅 결과 30건을 대표 샘플로 넣어
+출력 형식을 확인할 수 있게 했다.
 
 ## 디렉터리 구조
 ```
 ontology.json              태깅 코드·규칙 정의 (단일 원천)
 gold_examples.json         표준 태깅 예시
+programs.json              제도 골격 (팀 공유, 미포함)
 prompts/
   tagging_spec.md          태깅 명세(분류 기준·경계·판단 규칙)
 pipeline/
@@ -85,5 +88,7 @@ pipeline/
   write_batch.py           enum 검증 + 원자적 기록 + 체크포인트
   verify_merge.py          병합 + 8종 검증 리포트
 data/
+  raw/                     원자료 CSV (공개 데이터, 미포함)
+  work/                    파이프라인 생성물 (자동 생성, 커밋 제외)
   sample/enriched/         태깅 결과 샘플 30건
 ```
