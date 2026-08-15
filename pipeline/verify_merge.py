@@ -7,8 +7,8 @@
 import json, os, re
 from collections import Counter
 
-BASE = os.path.dirname(os.path.abspath(__file__))   # work
-ROOT = os.path.dirname(BASE)                          # 0610
+BASE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(BASE)
 ENR = os.path.join(BASE, "enriched")
 
 onto = json.load(open(os.path.join(ROOT, "ontology.json"), encoding="utf-8"))

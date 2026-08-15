@@ -3,11 +3,11 @@
  각 제도를 work/enriched/<program_id>.json 으로 원자적 기록 + checkpoint.json 갱신 + run.log append.
  잠긴 필드(program_id, regions)는 골격값과 대조해 검증. enum 유효성 즉시 검사.
  사용: python write_batch.py"""
-import json, os, csv, re, sys
+import json, os, sys
 from datetime import datetime, timezone
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(BASE)  # 0610
+ROOT = os.path.dirname(BASE)
 ENR = os.path.join(BASE, "enriched")
 os.makedirs(ENR, exist_ok=True)
 
